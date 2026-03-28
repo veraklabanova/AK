@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pandoc \"D:/___DEV/MyProjects/AK/AK_revised.docx\" -o \"D:/___DEV/MyProjects/AK/AK_revised.md\")",
+      "Bash(python \"C:/Users/Vera/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/d31fd299-80de-4562-bf05-130abc980795/b5873313-b924-4724-b02f-eb62f758873f/skills/docx/scripts/office/unpack.py\" \"D:/___DEV/MyProjects/AK/AK_revised.docx\" \"D:/___DEV/MyProjects/AK/unpacked/\")",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)",
+      "Read(//d/___DEV/MyProjects/**)",
+      "Bash(npx create-next-app@latest ak-legal --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)",
+      "Bash(rm -f AK_revised.md)",
+      "Bash(rm -rf unpacked)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
